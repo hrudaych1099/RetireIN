@@ -1,0 +1,89 @@
+version: "2026-12-31.1"
+assumptions:
+  macro.base:
+    effective_from: 1900-01-01
+    last_verified: null
+    source_url: "retirein/docs/assumptions.md"
+    status: ASSUMPTION
+    note: Illustrative annual effective rates for planning. Editable forecasts.
+    value:
+      general_inflation: 0.06
+      healthcare_inflation: 0.09
+      education_inflation: 0.09
+      equity_return: 0.10
+      debt_return: 0.065
+      gold_return: 0.06
+      real_estate_return: 0.06
+      cash_return: 0.04
+      volatilities:
+        equity: 0.18
+        debt: 0.045
+        gold: 0.15
+        real_estate: 0.12
+        cash: 0.005
+      correlation:
+        - [1.0, 0.05, 0.0, 0.25, 0.0]
+        - [0.05, 1.0, 0.10, 0.10, 0.20]
+        - [0.0, 0.10, 1.0, 0.05, 0.0]
+        - [0.25, 0.10, 0.05, 1.0, 0.0]
+        - [0.0, 0.20, 0.0, 0.0, 1.0]
+      inflation_volatility: 0.015
+      inflation_mean_reversion: 0.15
+      inflation_floor: 0.0
+  macro.conservative:
+    effective_from: 1900-01-01
+    last_verified: null
+    source_url: "retirein/docs/assumptions.md"
+    status: ASSUMPTION
+    note: Overrides to the Base assumption set.
+    value:
+      general_inflation: 0.07
+      healthcare_inflation: 0.10
+      education_inflation: 0.10
+      equity_return: 0.075
+      debt_return: 0.055
+      gold_return: 0.045
+      real_estate_return: 0.045
+      cash_return: 0.035
+  macro.optimistic:
+    effective_from: 1900-01-01
+    last_verified: null
+    source_url: "retirein/docs/assumptions.md"
+    status: ASSUMPTION
+    note: Overrides to the Base assumption set.
+    value:
+      general_inflation: 0.05
+      healthcare_inflation: 0.08
+      education_inflation: 0.08
+      equity_return: 0.12
+      debt_return: 0.075
+      gold_return: 0.07
+      real_estate_return: 0.075
+      cash_return: 0.045
+  scenario.stagflation:
+    effective_from: 1900-01-01
+    last_verified: null
+    source_url: "retirein/docs/assumptions.md"
+    status: ASSUMPTION
+    note: Additive changes in annual rates.
+    value:
+      inflation_delta: 0.03
+      return_delta: -0.03
+  scenario.lost_decade:
+    effective_from: 1900-01-01
+    last_verified: null
+    source_url: "retirein/docs/assumptions.md"
+    status: ASSUMPTION
+    note: Equity nominal return during the first ten years of retirement.
+    value:
+      duration_months: 120
+      equity_return: 0.01
+  scenario.sequence_risk:
+    effective_from: 1900-01-01
+    last_verified: null
+    source_url: "retirein/docs/assumptions.md"
+    status: ASSUMPTION
+    note: Annual effective equity return during the first two retirement years.
+    value:
+      duration_months: 24
+      equity_return: -0.30

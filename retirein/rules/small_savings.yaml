@@ -1,0 +1,87 @@
+version: "2026-12-31.1"
+rules:
+  ppf.interest_rate:
+    - value: 0.071
+      effective_from: "2026-10-01"
+      source_url: "https://www.dea.gov.in/files/budget_division_documents/R.pdf#page=1"
+      last_verified: "2026-12-31"
+      status: verified
+      effective_to: "2026-12-31"
+      note: "NSI rate table and DEA carry-forward notification."
+    - value: 0.071
+      effective_from: "2027-01-01"
+      source_url: "https://dea.gov.in/files/budget_division_documents/Revision_of_interest_rates_for_Small_Savings_Schemes_for_Q4_2026-27.pdf#page=1"
+      last_verified: "2026-12-31"
+      status: verified
+      effective_to: "2027-03-31"
+      note: "DEA OM F.No. 1/4/2019-NS carries forward Q3 rates."
+  scss.interest_rate:
+    - value: 0.082
+      effective_from: "2026-10-01"
+      source_url: "https://www.dea.gov.in/files/budget_division_documents/R.pdf#page=1"
+      last_verified: "2026-12-31"
+      status: verified
+      effective_to: "2026-12-31"
+      note: "NSI rate table and DEA carry-forward notification."
+    - value: 0.082
+      effective_from: "2027-01-01"
+      source_url: "https://dea.gov.in/files/budget_division_documents/Revision_of_interest_rates_for_Small_Savings_Schemes_for_Q4_2026-27.pdf#page=1"
+      last_verified: "2026-12-31"
+      status: verified
+      effective_to: "2027-03-31"
+      note: "DEA OM F.No. 1/4/2019-NS carries forward Q3 rates."
+  nsc.interest_rate:
+    - value: 0.077
+      effective_from: "2026-10-01"
+      source_url: "https://www.dea.gov.in/files/budget_division_documents/R.pdf#page=1"
+      last_verified: "2026-12-31"
+      status: verified
+      effective_to: "2026-12-31"
+      note: "NSI rate table and DEA carry-forward notification."
+    - value: 0.077
+      effective_from: "2027-01-01"
+      source_url: "https://dea.gov.in/files/budget_division_documents/Revision_of_interest_rates_for_Small_Savings_Schemes_for_Q4_2026-27.pdf#page=1"
+      last_verified: "2026-12-31"
+      status: verified
+      effective_to: "2027-03-31"
+      note: "DEA OM F.No. 1/4/2019-NS carries forward Q3 rates."
+  scss.minimum_age:
+    value: 60
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Standard age. Employer retirement exceptions depend on service and opening date."
+  scss.lock_years:
+    value: 5
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27"
+    last_verified: "2026-12-31"
+    status: verified
+  scss.early_closure_penalties:
+    value: [[12, "recover_paid_interest"], [24, 0.015], [60, 0.01]]
+    effective_from: "2019-12-12"
+    source_url: "https://www.indiapost.gov.in/documents/offerings/schemesandservices/posb/SeniorCitizensSavingsScheme2019English.pdf#page=2"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Each upper month is exclusive. Premature closure liquidates the whole deposit. Extension has different early closure terms."
+  scss.extended_early_closure_penalty:
+    value: 0.01
+    effective_from: "2023-11-09"
+    source_url: "https://utilities.cept.gov.in/dop/pdfbind.ashx?id=9187#page=1"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "First year of an extension; applies to whole principal."
+  nsc.maturity_years:
+    value: 5
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27"
+    last_verified: "2026-12-31"
+    status: verified
+  nsc.premature_exception:
+    value: null
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/InternalPage.aspx?Id_Pk=27"
+    last_verified: null
+    status: NEEDS_VERIFICATION
+    note: "Early payment requires a documented statutory exception."

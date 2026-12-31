@@ -1,0 +1,30 @@
+version: "2026-12-31.1"
+rules:
+  tax.fiscal_year:
+    value: 2026
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/15766092/FAQs-Budget-2026.pdf#page=64"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.nps_annuity_slab:
+    value: true
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.ppf_exempt:
+    value: true
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.state_and_tds:
+    value: null
+    effective_from: "2026-04-01"
+    source_url: "https://wm.incometaxindia.gov.in/w/section-393-5"
+    last_verified: null
+    status: NEEDS_VERIFICATION
+    note: "Section 393 is a federal withholding reference. State payroll levies and taxpayer-specific withholding need separate verification."

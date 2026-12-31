@@ -1,0 +1,373 @@
+version: "2026-12-31.2"
+rules:
+  epf.employee_rate:
+    value: 0.12
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=83"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Standard covered establishments only."
+  epf.employer_rate:
+    value: 0.12
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=83"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Standard covered establishments only."
+  epf.wage_ceiling:
+    value: 15000
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=36"
+    last_verified: "2026-12-31"
+    status: verified
+  epf.interest_rate:
+    value: 0.0825
+    effective_from: "2025-04-01"
+    source_url: "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2234502&lang=2&reg=48"
+    last_verified: null
+    status: NEEDS_VERIFICATION
+    effective_to: "2026-03-31"
+    note: "FY 2025–26 CBT recommendation found. Check the final government declaration and later years before using this value."
+  epf.taxable_employee_threshold:
+    value: 250000
+    effective_from: "2021-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  epf.taxable_employee_threshold_no_employer:
+    value: 500000
+    effective_from: "2021-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  epf.interest_first_month_after_contribution:
+    value: true
+    effective_from: "1952-09-02"
+    source_url: "https://eproceedings.epfindia.gov.in/uploads/judgement/279930000192025-1.pdf#page=3"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Accrual once a month and credit at FY end under paragraph 60."
+  epf.final_settlement_service_exemption:
+    value: 5
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/en/income-from-salary"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Continuous qualifying service under ordinary exemption; exceptions apply."
+  epf.medical_advance_limit:
+    value: null
+    effective_from: "2026-04-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=36"
+    last_verified: null
+    status: NEEDS_VERIFICATION
+    note: "Verify current scheme, legacy provisions, transition circular and qualifying purpose."
+  eps.diversion_rate:
+    value: 0.0833
+    effective_from: "1995-11-16"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=36"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.wage_ceiling:
+    value: 15000
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=36"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Ordinary statutory ceiling; no higher-pension election."
+  eps.min_service_years:
+    value: 10
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=37"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.eligible_service_round_up_fraction:
+    value: 0.5
+    effective_from: "1995-11-16"
+    source_url: "https://www.epfindia.gov.in/site_docs/PDFs/Circulars/Y2010-2011/EPS95_update.pdf#page=13"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "EPS paragraph 9: for ordinary eligible-service calculation, six months or more counts as one year."
+  eps.pension_age:
+    value: 58
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=37"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.early_age:
+    value: 50
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=37"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.divisor:
+    value: 70
+    effective_from: "1995-11-16"
+    source_url: "https://epfindia.gov.in/site_docs/PDFs/PQ_PDFs/PQ_MonsoonSession_2021_RS_Eng.pdf#page=38"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.minimum_pension:
+    value: 1000
+    effective_from: "2014-09-01"
+    source_url: "https://epfindia.gov.in/site_docs/PDFs/PQ_PDFs/PQ_MonsoonSession_2021_RS_Eng.pdf#page=38"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.early_reduction:
+    value: 0.04
+    effective_from: "2014-09-01"
+    source_url: "https://pmvbry-cdn.epfindia.gov.in/wp-content/uploads/2025/08/Annual_Report_2023-24.pdf#page=37"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Proportion per year before normal pension age."
+  eps.deferred_increase:
+    value: 0.04
+    effective_from: "2016-04-25"
+    source_url: "https://epfindia.gov.in/site_docs/PDFs/Tenders/RFPValuerEPS_HeadOffice_042021.pdf#page=6"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Increase is relative to the original pension for each completed year of deferral."
+  eps.deferred_max_age:
+    value: 60
+    effective_from: "2016-04-25"
+    source_url: "https://epfindia.gov.in/site_docs/PDFs/Tenders/RFPValuerEPS_HeadOffice_042021.pdf#page=6"
+    last_verified: "2026-12-31"
+    status: verified
+  eps.salary_average_months:
+    value: 60
+    effective_from: "2014-09-01"
+    source_url: "https://epfindia.gov.in/site_docs/PDFs/PQ_PDFs/PQ_BudgetSession2015_RS_English.pdf#page=19"
+    last_verified: "2026-12-31"
+    status: verified
+  epf.final_settlement_retirement_age:
+    value: 55
+    effective_from: "1952-09-02"
+    source_url: "https://epfindia.gov.in/site_docs/PDFs/Downloads_PDFs/Form19_instructions_Eng.pdf#page=1"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Form 19 standard retirement route following cessation of employment."
+  epf.premature_settlement_wait_months:
+    value: 12
+    effective_from: "2025-10-15"
+    source_url: "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2179689&lang=2&reg=48"
+    last_verified: null
+    status: NEEDS_VERIFICATION
+    note: "CBT reform announcement. Confirm operative notification and transition date before granting access."
+  ppf.annual_cap:
+    value: 150000
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  ppf.maturity_years:
+    value: 15
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Years from the close of the opening FY."
+  ppf.extension_years:
+    value: 5
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  ppf.extension_max_withdrawal_rate:
+    value: 0.6
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Aggregate over a contributing extension block."
+  ppf.withdrawal_opening_fy_offset:
+    value: 6
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Opening FY is index 0. Withdrawal begins after five years have elapsed from end of the opening year."
+  ppf.withdrawal_rate:
+    value: 0.5
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Apply to the lower of the two statutory historic balances."
+  ppf.withdrawal_history_offset:
+    value: 4
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Fourth FY immediately preceding the withdrawal FY."
+  ppf.withdrawals_per_fy:
+    value: 1
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  ppf.interest_cutoff_day:
+    value: 5
+    effective_from: "2019-12-12"
+    source_url: "https://www.nsiindia.gov.in/writereaddata/SchemeRules/PublicProvidentFundSchemeRule.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Lowest balance after close of the fifth day through month end."
+  nps.normal_age:
+    value: 60
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.maximum_exit_age:
+    value: 85
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/en/schemes/national-pension-system/nps-for-all-citizen-models"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Upper age for exit. See also PFRDA CG/CAB Exits and Withdrawals FAQ 43 for continued partial withdrawals."
+  nps.late_joiner_full_exit_threshold:
+    value: 1200000
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2BExits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%2BRegulations%2B2015%2B_Last%2Bamended%2Bon%2B20%2BJuly%2B2026_%2B%281%29.pdf/13d120b9-f1d6-c2af-5bed-f0464de5fa2e#page=37"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Non-government subscribers who joined on or after the standard retirement age. Annuity is available as an alternative."
+  nps.normal_subscription_years:
+    value: 15
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Regulation 2(1)(k)(1)(ii) and regulation 4(1)(a). The subscription-period route does not apply to employment-linked schemes. Higher scheme-specific periods may apply."
+  nps.normal_annuity_gov:
+    value: 0.4
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Standard annuity route; separate systematic options apply."
+  nps.normal_annuity_nongov:
+    value: 0.2
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Standard annuity route; separate systematic options apply."
+  nps.early_annuity:
+    value: 0.8
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Ordinary premature exit annuity route."
+  nps.normal_full_exit_threshold:
+    value: 800000
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.early_full_exit_threshold:
+    value: 500000
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.systematic_exit_upper_threshold:
+    value: 1200000
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.systematic_exit_upfront_cap:
+    value: 600000
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.partial_own_contribution_rate:
+    value: 0.25
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.partial_tax_exempt_rate:
+    value: 0.25
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Qualifying partial withdrawals within the limit on own contributions."
+  nps.partial_min_years:
+    value: 3
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+  nps.partial_max_count:
+    value: 4
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Before the later of age 60 and retirement/superannuation."
+  nps.partial_gap_months:
+    value: 48
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Before the later of age 60 and retirement/superannuation."
+  nps.partial_post_retirement_gap_months:
+    value: 36
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "After the later of age 60 and retirement/superannuation."
+  nps.partial_purposes:
+    value: ["education","marriage","housing","medical","disability","regulated_loan_settlement"]
+    effective_from: "2025-12-16"
+    source_url: "https://www.pfrda.org.in/documents/33652/184762/PFRDA%2B%28Exits%2Band%2BWithdrawals%2Bunder%2Bthe%2BNPS%29%2BRegulations%2C%2B2015%2B%5BLast%2Bamended%2Bon%2B16%2BDecember%2B2025%5D.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Regulation 8 conditions apply within each purpose."
+  gratuity.days:
+    value: 15
+    effective_from: "2025-11-21"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/%E2%80%8B%E2%80%8Bretirement-benefits"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Standard monthly-rated employee formula; special employment cases differ."
+  gratuity.month_divisor:
+    value: 26
+    effective_from: "2025-11-21"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/%E2%80%8B%E2%80%8Bretirement-benefits"
+    last_verified: "2026-12-31"
+    status: verified
+  gratuity.round_fraction_years:
+    value: 0.5
+    effective_from: "2025-11-21"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/%E2%80%8B%E2%80%8Bretirement-benefits"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Only a part in excess of six months is rounded up."
+  gratuity.minimum_service:
+    value: 5
+    effective_from: "2025-11-21"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/%E2%80%8B%E2%80%8Bretirement-benefits"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Ordinary case. Fixed term, death and disability rules differ."
+  gratuity.exemption_cap:
+    value: 2000000
+    effective_from: "2018-03-29"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/%E2%80%8B%E2%80%8Bretirement-benefits"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Private employment. Prior exemptions and eligible formula can reduce the remaining exemption."
+  gratuity.statutory_payment_cap:
+    value: 2000000
+    effective_from: "2025-11-21"
+    source_url: "https://www.labour.gov.in/static/uploads/2026/11/da640b1558a315e81e22ce5ac12f463f.pdf#page=26"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Ministry of Labour and Employment consolidated FAQs 128–129, Code on Social Security section 53(3). Ordinary statutory benefit. Enter employer-confirmed payout when better terms or service rules apply."

@@ -1,0 +1,55 @@
+version: "model-defaults-2"
+assumptions:
+  model.calendar:
+    value:
+      financial_year_start_month: 4
+      annual_inflation_step_month: 4
+    effective_from: "1900-01-01"
+    source_url: "retirein/docs/formulas.md"
+    status: ASSUMPTION
+    last_verified: null
+    note: "Existing RetireIN monthly conventions for the financial-year boundary and default annual inflation step."
+  model.solver_defaults:
+    value:
+      return_search_bounds: [-0.5, 0.5]
+      sensitivity_step: 0.01
+      swr_rates: [0.025, 0.03, 0.035, 0.04, 0.045, 0.05]
+      swr_horizons: [25, 30, 35, 40]
+      swr_equity_shares: [0.3, 0.5, 0.7]
+    effective_from: "1900-01-01"
+    source_url: "retirein/docs/formulas.md"
+    status: ASSUMPTION
+    last_verified: null
+    note: "Existing illustrative solver search and comparison defaults."
+  model.strategy_example:
+    value:
+      initial_withdrawal_rate: 0.04
+      guardrail_band: 0.20
+      guardrail_adjustment: 0.10
+      annuity_rate: 0.065
+    effective_from: "1900-01-01"
+    source_url: "retirein/docs/formulas.md"
+    status: ASSUMPTION
+    last_verified: null
+    note: "Editable examples from the RetireIN specification. Obtain an annuity quote for actual pricing."
+  model.spending_smile:
+    value:
+      points:
+        - {age: 50, value: 1.08}
+        - {age: 65, value: 1.05}
+        - {age: 75, value: 0.94}
+        - {age: 85, value: 0.98}
+        - {age: 95, value: 1.12}
+    effective_from: "1900-01-01"
+    source_url: "retirein/docs/formulas.md"
+    status: ASSUMPTION
+    last_verified: null
+    note: "Illustrative spending pattern. Replace these multipliers with household assumptions."
+rules:
+  mortality.ialm_placeholder:
+    value: null
+    effective_from: "1900-01-01"
+    source_url: "retirein/rules/mortality_placeholder.csv"
+    last_verified: null
+    status: NEEDS_VERIFICATION
+    note: "No licensed, verified mortality rates are bundled. Fixed horizon is the default."

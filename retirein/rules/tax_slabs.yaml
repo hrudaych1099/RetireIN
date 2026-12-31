@@ -1,0 +1,301 @@
+version: "2026-12-31.2"
+rules:
+  tax.old.slabs.adult:
+    value: [[250000,0],[500000,0.05],[1000000,0.2],[null,0.3]]
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.slabs.senior:
+    value: [[300000,0],[500000,0.05],[1000000,0.2],[null,0.3]]
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.slabs.super_senior:
+    value: [[500000,0],[1000000,0.2],[null,0.3]]
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.new.slabs:
+    value: [[400000,0],[800000,0.05],[1200000,0.1],[1600000,0.15],[2000000,0.2],[2400000,0.25],[null,0.3]]
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/15766092/FAQs-Budget-2026.pdf#page=64"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.standard_deduction:
+    value: 50000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/en/income-from-salary"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.new.standard_deduction:
+    value: 75000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/en/income-from-salary"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.rebate_threshold:
+    value: 500000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=195"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.rebate_cap:
+    value: 12500
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=195"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.rebate_marginal_relief:
+    value: false
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=195"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.new.rebate_threshold:
+    value: 1200000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=195"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.new.rebate_cap:
+    value: 60000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=195"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.new.rebate_marginal_relief:
+    value: true
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/20117/43006/Income-tax-Act-2025_2026_2026-08-25_10-41-45_a1d3cd_en.pdf/b6240d88-c54c-d2b6-04ee-5703d0bcde4f#page=195"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.old.surcharge:
+    value: [[5000000,0.1],[10000000,0.15],[20000000,0.25],[50000000,0.37]]
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.new.surcharge:
+    value: [[5000000,0.1],[10000000,0.15],[20000000,0.25]]
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.special_gain_surcharge_cap:
+    value: 0.15
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.senior_age:
+    value: 60
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.super_senior_age:
+    value: 80
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.cess:
+    value: 0.04
+    effective_from: "2026-04-01"
+    source_url: "https://www.indiabudget.gov.in/doc/memo.pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.equity_stcg_rate:
+    value: 0.2
+    effective_from: "2026-04-01"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Capital-Gain_2026-03-19_04-23-21_6cf0a8_en.pdf/e618991c-ac51-4d19-fbbc-bb18013f948d#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+    note: "Qualifying equity / equity-oriented fund gains with applicable STT."
+  tax.equity_ltcg_rate:
+    value: 0.125
+    effective_from: "2026-04-01"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Capital-Gain_2026-03-19_04-23-21_6cf0a8_en.pdf/e618991c-ac51-4d19-fbbc-bb18013f948d#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.equity_ltcg_exemption:
+    value: 125000
+    effective_from: "2026-04-01"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Capital-Gain_2026-03-19_04-23-21_6cf0a8_en.pdf/e618991c-ac51-4d19-fbbc-bb18013f948d#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.equity_ltcg_months:
+    value: 12
+    effective_from: "2024-07-23"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Capital-Gain_2026-03-19_04-23-21_6cf0a8_en.pdf/e618991c-ac51-4d19-fbbc-bb18013f948d#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Long-term holding must exceed this period."
+  tax.other_ltcg_rate:
+    value: 0.125
+    effective_from: "2026-04-01"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Capital-Gain_2026-03-19_04-23-21_6cf0a8_en.pdf/e618991c-ac51-4d19-fbbc-bb18013f948d#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+    note: "Models post-reform rate without indexation elections."
+  tax.unlisted_ltcg_months:
+    value: 24
+    effective_from: "2024-07-23"
+    source_url: "https://wmstatic-prd.incometaxindia.gov.in/documents/20117/42998/Capital-Gain_2026-03-19_04-23-21_6cf0a8_en.pdf/e618991c-ac51-4d19-fbbc-bb18013f948d#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Long-term holding must exceed this period."
+  tax.rent_deduction:
+    value: 0.3
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+    note: "Section 22, on net annual value."
+  tax.nps_lump_exempt:
+    value: 0.6
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+    note: "Schedule II, NPS exit exemption measured against total exit wealth."
+  tax.round_to:
+    value: 10
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-computation-of-tax-1"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+  tax.debt_mf_new_rules_from:
+    value: "2023-04-01"
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=143"
+    last_verified: "2026-12-31"
+    status: verified
+    effective_to: "2027-03-31"
+    note: "Holding-period overrides apply only to qualifying specified mutual funds."
+  tax.listed_other_ltcg_months:
+    value: 12
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=21"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 2(101), includes eligible listed securities and listed fund units."
+  tax.equity_grandfathered_acquisition_before:
+    value: "2018-02-01"
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=157"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 90(7); qualified 31 January 2018 reference value entered by the user."
+  tax.unlisted_bond_transfer_from:
+    value: "2024-07-23"
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=144"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 76(2)(b)."
+  tax.sgb_original_issue_maturity_exempt:
+    value: true
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/finance-act-2026-pdf-1#page=43"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Finance Act 2026 section 43, amending section 70(1)(x)."
+  tax.leave_encashment_cap:
+    value: 2500000
+    effective_from: "2023-04-01"
+    source_url: "https://www.incometaxindia.gov.in/en/income-from-salary"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Notification 31/2023 dated 24 May 2023; read with section 19(1) table row 14."
+  tax.leave_encashment_salary_months:
+    value: 10
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=50"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 19(1) table row 14."
+  tax.capital_loss_carry_forward_years:
+    value: 8
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=172"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Sections 108 and 111: short-term loss may offset either term, long-term loss only long-term gains."
+  tax.old.house_property_cross_head_loss_cap:
+    value: 200000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=171"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 109(1)(b). The new regime precludes cross-head house property loss set-off under section 202(2)(b)."
+  tax.property_stamp_consideration_multiplier:
+    value: 1.10
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=146"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 78(1)(b), ordinary stamp duty value safe harbour."
+  tax.property_indexed_acquisition_before:
+    value: "2024-07-23"
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=258"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 197(3), acquisition date cutoff for the resident tax comparison."
+  tax.property_indexed_comparison_rate:
+    value: 0.20
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=259"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 197(3), indexed comparison rate."
+  tax.family_pension_deduction_divisor:
+    value: 3
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=163"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Income-tax Act, 2025, section 93(1)(d)."
+  tax.old.family_pension_deduction_cap:
+    value: 15000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=163"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 93(1)(d)(ii)."
+  tax.new.family_pension_deduction_cap:
+    value: 25000
+    effective_from: "2026-04-01"
+    source_url: "https://www.incometaxindia.gov.in/documents/d/guest/income_tax_act_2025_as_amended_by_fa_act_2026-pdf#page=163"
+    last_verified: "2026-12-31"
+    status: verified
+    note: "Section 93(1)(d)(i), where section 202(1) applies."

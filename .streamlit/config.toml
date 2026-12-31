@@ -1,0 +1,36 @@
+[browser]
+gatherUsageStats = false
+
+[theme]
+primaryColor = "#176951"
+backgroundColor = "#FBFCFA"
+secondaryBackgroundColor = "#EFF4EE"
+textColor = "#1D2F29"
+borderColor = "#C9D8CF"
+linkColor = "#176951"
+baseRadius = "8px"
+buttonRadius = "8px"
+showWidgetBorder = true
+showSidebarBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@600;700&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["32px", "24px", "20px", "16px", "14px", "12px"]
+headingFontWeights = [700, 700, 600, 600, 500, 500]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 700
+paddingTop = "1.25rem"
+paddingBottom = "2rem"
+greenColor = "#176951"
+greenBackgroundColor = "#E7F4EC"
+greenTextColor = "#12513F"
+redColor = "#B42318"
+redBackgroundColor = "#FDECEC"
+redTextColor = "#8A1C13"
+orangeColor = "#9A6700"
+orangeBackgroundColor = "#FFF4D6"
+orangeTextColor = "#6B4700"
+grayColor = "#5F6B66"
+chartCategoricalColors = ["#176951", "#355F8A", "#9A6700", "#B42318", "#5F6B66"]
