@@ -90,4 +90,8 @@ Statutory and macroeconomic inputs are versioned in [`retirein/rules`](retirein/
 
 ## License
 
-No license file is currently included. Until a license is added, the repository should be treated as source-available for review and local use, not as software released under an open-source license.
+This project is licensed under the [MIT License](LICENSE).
+
+## AI Disclosure
+
+Portions of this codebase, documentation, and UI were developed with the assistance of AI coding tools. All financial models, tax/scheme rules, and outputs should be independently verified against official sources before relying on them for financial decisions.
