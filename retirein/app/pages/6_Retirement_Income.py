@@ -19,7 +19,9 @@ from retirein.engine.rules_loader import load_rules
 
 plan = init()
 st.title("Retirement income")
+st.caption("This page checks month by month whether pensions, the spouse's remaining salary, other income, and accessible savings cover household costs through the planning horizon. A cash shortfall is a month when the modeled need is not fully met.")
 data = plan_data(plan)
+st.caption("The withdrawal approach controls how the plan draws from accounts. Use the monthly cash-flow check to assess a retirement date.")
 strategy = data["strategy"]
 strategy["kind"] = st.selectbox("Withdrawal approach", ["expense_driven", "fixed_real", "fixed_percentage", "guardrails", "bucket", "floor_upside"], index=["expense_driven", "fixed_real", "fixed_percentage", "guardrails", "bucket", "floor_upside"].index(plan.strategy.kind))
 strategy = json_detail("Withdrawal and annuity settings (JSON)", strategy, key="strategy_json")
@@ -36,6 +38,7 @@ if outcome is not None:
     c.metric("Total shortfall · nominal", money(sum(retirement.shortfalls)))
     path_chart([row for row in corpus_path(plan, outcome) if row[0] >= plan.retirement_month], "Retirement corpus · nominal and real INR")
     flow = pd.DataFrame({"Month from retirement": range(len(retirement.expenses)), "Expenses · nominal ₹": retirement.expenses, "Income · nominal ₹": retirement.income, "Gross withdrawal · nominal ₹": retirement.withdrawals, "Net withdrawal · nominal ₹": retirement.net_withdrawals, "Shortfall · nominal ₹": retirement.shortfalls})
+    st.caption("In the monthly table, compare expenses with income and net withdrawals. A positive shortfall is unmet cash need; gross withdrawals can be larger than spendable net withdrawals.")
     st.dataframe(flow, hide_index=True, width="stretch")
     view = st.segmented_control("Income chart rupees", ["Nominal", "Today's rupees"], default="Nominal")
     price = expense_schedule(plan).deflator[plan.retirement_month:]
@@ -48,6 +51,7 @@ if outcome is not None:
     stack = pd.DataFrame(income)
     st.plotly_chart(px.area(stack, labels={"index": "Month from retirement", "value": "Income (₹ lakh)"},
                             title="Income sources after estimated tax"), width="stretch")
+    st.caption("The income chart shows how earnings, pensions, and withdrawals change as each source starts or ends.")
     taxes = [
         {"Person": owner, "Financial year": f"{year}–{year + 1}",
          "Estimated tax (₹)": tax.total, "Withdrawal tax (₹)": tax.on_withdrawals,
@@ -57,6 +61,7 @@ if outcome is not None:
     ]
     if taxes:
         st.subheader("Financial-year tax estimate")
+        st.caption("These estimates show how tax reduces spendable income and withdrawals for each person and financial year.")
         st.dataframe(taxes, hide_index=True, width="stretch")
     if outcome.pretax_retirement is not None:
         st.metric("Required corpus before tax", money(outcome.pretax_required_corpus), border=True,
@@ -65,6 +70,7 @@ if outcome is not None:
     notices(outcome)
 
 st.subheader("Planning decisions")
+st.caption("Use these calculations to test a retirement age, extra monthly saving, spending level, assumed return, or years until a modeled cash gap. Confirm any answer against the monthly projection above.")
 question = st.selectbox("Calculate", ["Additional monthly SIP", "Retirement age meeting target",
                                       "Maximum monthly spending", "Required annual return", "Years of runway"])
 confidence = st.selectbox("Target", ["Monthly cash-flow check", "80% of simulated paths", "90% of simulated paths", "95% of simulated paths"])

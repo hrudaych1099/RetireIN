@@ -14,7 +14,7 @@ from retirein.app.ui import (
 
 plan = init()
 st.title("Assets and glide path")
-st.caption("Add each savings or investment account. Enter its current balance and any ongoing deposits.")
+st.caption("Accounts supply the money available to spend or invest. Enter each current balance, owner, and ongoing deposit so the plan can project what is available when work ends.")
 data = plan_data(plan)
 
 account_options = [None, *range(len(plan.assets))]
@@ -22,6 +22,7 @@ chosen_account = st.selectbox("Account to edit", account_options,
                               format_func=lambda index: "Add an account" if index is None else f"{plan.assets[index].name or plan.assets[index].id} ({plan.assets[index].owner})")
 account = data["assets"][chosen_account] if chosen_account is not None else {}
 account_key = f"account_{chosen_account}"
+st.caption("Account type and investment mix set how the balance is projected. Regular deposits add to savings while working; tax treatment and account access affect what can be spent.")
 kinds = [
     "cash", "emergency_fund", "mutual_fund", "equity", "fd", "rd", "epf", "eps",
     "ppf", "nps", "scss", "nsc", "kvp", "small_savings", "gold", "real_estate",
@@ -95,6 +96,7 @@ if chosen_account is not None and st.button("Remove selected account"):
 st.caption("EPF, PPF, NPS, property, and tax lots may need additional details below. Review the notices before relying on a result.")
 
 with st.expander("Advanced account and glide-path settings"):
+    st.caption("Use account details when access dates, scheme rules, or tax basis affect spendable cash. The glide path changes the planned equity share by age; contribution timing sets when deposits enter the projection.")
     st.caption("Amounts are ₹. Rates and shares in these tables are decimal fractions. Account IDs must be unique.")
     st.caption("For earlier NPS Tier I withdrawals, enter the count, last date and total amount withdrawn in the NPS account details. Confirm whether a housing withdrawal has been used.")
     st.caption('For government NPS or an uncertain exit before 60, enter exit_route as "normal", "premature" or "defer" in NPS details after confirming eligibility. Use all_citizen only for the standard non-employment-linked account. The model uses the owner’s retirement month for an exit.')

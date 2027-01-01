@@ -26,6 +26,7 @@ if advanced:
 
 with st.container(border=True):
     st.subheader("Quick-start assumptions")
+    st.caption("Use this for an initial estimate: ages set the timeline, current assets and monthly investment set the starting funds, spending and pension set the cash need, and return and inflation set how those amounts change.")
     st.caption("Calculate updates the plan's accounts, spending, and income with these values.")
     with st.form("quick_start"):
         a, b, c = st.columns(3, gap="large")

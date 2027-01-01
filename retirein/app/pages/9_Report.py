@@ -6,6 +6,7 @@ from retirein.engine.rules_loader import load_rules
 
 plan = init()
 st.title("Report")
+st.caption("This page summarizes the current plan's account value at retirement, estimated amount needed, monthly cash coverage, assumptions, and verification notices. Download it to compare saved retirement-date scenarios or discuss the inputs with your family.")
 outcome = result(plan)
 if outcome is not None:
     metrics(outcome)

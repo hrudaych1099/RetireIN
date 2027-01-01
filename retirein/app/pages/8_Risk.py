@@ -9,8 +9,10 @@ from retirein.engine.schemas import SimulationSettings
 
 plan = init()
 st.title("Risk and Monte Carlo")
+st.caption("This page explores how the result changes when future returns and inflation vary. The simulated success percentage is the share of modeled paths that meet the cash target, not a promise that the plan will succeed.")
 st.caption("Use the monthly projection to check account access. Fast simulations illustrate market risk with pooled assets, approximate tax and scheme cash flows, and hypothetical return, volatility and inflation defaults.")
 data = plan_data(plan)
+st.caption("Path count controls how many possible outcomes are sampled; the seed makes the same test repeatable. Choose a return model before running the simulation.")
 a, b, c = st.columns(3)
 paths = a.number_input("Simulation paths", 1, 50_000, int(plan.simulation.paths), step=100)
 seed = b.number_input("Random seed", 0, 2_147_483_647, int(plan.simulation.seed))
@@ -42,6 +44,7 @@ except ValueError:
     settings_key = ""
 sim = st.session_state.get("risk_result") if st.session_state.get("risk_input") == plan.model_dump_json() + settings_key else None
 if sim is not None:
+    st.caption("Read the success percentage alongside the shortfall amount and the corpus range. A low corpus path shows how an unfavorable sequence can affect the plan.")
     st.metric("Simulated paths meeting the modeled cash target", f"{sim.success_probability:.1%}", border=True)
     st.caption(f"{sim.paths:,} paths · seed {sim.seed} · scope: {', '.join(sim.scope)}")
     st.metric("Mean shortfall among failed paths · today's rupees", money(sim.expected_real_shortfall), border=True)
@@ -68,6 +71,7 @@ if sim is not None:
     for warning in sim.warnings:
         st.warning(str(warning))
 st.subheader("Sensitivity")
+st.caption("Sensitivity changes one assumption at a time to show which inflation or return inputs move the projected surplus most. The withdrawal-rate comparison explores different horizons and equity shares.")
 base = result(plan)
 if base is not None:
     if st.button("Calculate sensitivity tornado"):

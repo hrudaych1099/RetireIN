@@ -18,6 +18,7 @@ st.caption("Enter household monthly costs and one-time goals in today's rupees."
 data = plan_data(plan)
 
 st.subheader("Monthly expenses")
+st.caption("Monthly costs are the cash the household needs to cover. Mark necessities as essential so the result can show when even those costs cannot be met. Set start or end ages only for costs that change over time.")
 expense_options = [None, *range(len(plan.expenses))]
 chosen_expense = st.selectbox("Expense to edit", expense_options,
                               format_func=lambda index: "Add monthly expense" if index is None else plan.expenses[index].category)
@@ -59,6 +60,7 @@ if chosen_expense is not None and st.button("Remove selected expense"):
         st.rerun()
 
 st.subheader("One-time goals")
+st.caption("Add large costs that will happen once, such as repairs or a planned purchase. The amount and timing show whether enough cash is available when the goal occurs.")
 goal_options = [None, *range(len(plan.goals))]
 chosen_goal = st.selectbox("Goal to edit", goal_options,
                            format_func=lambda index: "Add one-time goal" if index is None else plan.goals[index].name)

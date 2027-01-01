@@ -14,6 +14,7 @@ from retirein.app.ui import (
 
 plan = init()
 st.title("Profile and income")
+st.caption("Ages set when earnings stop and how long the household plan runs. Set retirement age to current age to test retiring now; enter salary when the person will keep working.")
 data = plan_data(plan)
 include_spouse = st.checkbox("Include spouse in this plan", value=plan.profile.spouse is not None)
 with st.form("profile"):
@@ -40,6 +41,7 @@ with st.form("profile"):
         data["profile"]["marital_status"] = st.selectbox("Household status", ["single", "married", "partnered", "divorced", "widowed"], index=["single", "married", "partnered", "divorced", "widowed"].index(plan.profile.marital_status))
     if include_spouse:
         st.subheader("Spouse")
+        st.caption("The spouse's age, salary, and retirement age let the plan count their earnings while they work and continue the household projection through their planning age.")
         spouse = data["profile"]["spouse"] or {}
         spouse_a, spouse_b, spouse_c = st.columns(3)
         with spouse_a:
@@ -58,6 +60,7 @@ with st.form("profile"):
 if submitted and save(data):
     st.rerun()
 st.subheader("Pensions and other income")
+st.caption("Add recurring income the household can use after retirement. The recipient, monthly amount, and start age determine when it helps cover expenses; add an end age if payments stop.")
 income_options = [None, *range(len(plan.incomes))]
 chosen_income = st.selectbox("Income to edit", income_options, format_func=lambda index: "Add income" if index is None else f"{plan.incomes[index].name} ({plan.incomes[index].owner})")
 entry = data["incomes"][chosen_income] if chosen_income is not None else {}
